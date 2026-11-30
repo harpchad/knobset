@@ -13,13 +13,13 @@
     "@fontsource-variable/geist": "^5.3.0",
     "@tailwindcss/vite": "^4.3.5",
     "@tanstack/react-table": "^9.3.1",
-    "@tanstack/react-virtual": "^3.14.26",
+    "@tanstack/react-virtual": "^3.14.28",
     "@tauri-apps/api": "^2",
     "@tauri-apps/plugin-dialog": "^2.8.4",
     "@tauri-apps/plugin-opener": "^2.7.3",
     "class-variance-authority": "^0.7.1",
     "cn": "^0.5.2",
-    "lucide-react": "^1.72.0",
+    "lucide-react": "^1.82.0",
     "radix-ui": "^1.8.1",
     "react": "^19.1.0",
     "react-dom": "^19.1.0",
@@ -30,13 +30,13 @@
   },
   "devDependencies": {
     "@tauri-apps/cli": "^2",
-    "@types/node": "^26.6.6",
-    "@types/react": "^19.1.8",
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
     "@types/react-dom": "^19.1.6",
     "@vitejs/plugin-react": "^6.3.0",
-    "shadcn": "^4.23.0",
+    "shadcn": "^4.23.1",
     "typescript": "~7.0.2",
-    "vite": "^8.3.8"
+    "vite": "^8.4.0"
   },
   "license": "MPL-2.0",
   "overrides": {
