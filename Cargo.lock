@@ -2009,9 +2009,9 @@ dependencies = [
 
 [[package]]
 name = "innospect"
-version = "0.2.0"
+version = "0.3.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "eac77c440f9d6c33c784b6fa4afcd79fb59863bf51a268cc3b21aa3e9432ecac"
+checksum = "9db9a558f3d3d044f3235dbd1812e6ebefb8dcf634c98dac360229a10beb4d06"
 dependencies = [
  "bitflags 2.13.2",
  "bzip2",
@@ -2356,9 +2356,9 @@ checksum = "f9f8bd3e56ce4dfc153cf470fffbfa98c7620958b312ca5c3a4b8d5181fd13c6"
 
 [[package]]
 name = "lzma-rust2"
-version = "0.21.0"
+version = "0.25.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "fde178a3caf126c440fa15628147772d8ee590a39477d711353fbe2e58a73a5b"
+checksum = "ef1d73c59a56771343712b22ea5615092c612c16ba291c0979e3105dfeec4890"
 
 [[package]]
 name = "lzxd"
