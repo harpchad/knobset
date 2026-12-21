@@ -6,6 +6,11 @@ All notable changes to Knobset are documented here. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- A Get in touch section in the README, and GitHub Discussions for
+  questions, test results and offers to help.
+
 ### Fixed
 
 - Release builds failed on macOS 27: a stripped proc-macro library
