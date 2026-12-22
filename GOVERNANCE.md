@@ -3,6 +3,9 @@
 Knobset has a single maintainer, Chad Harp ([@harpchad](https://github.com/harpchad)),
 who started the project and makes the final call on what goes in. Anyone
 can take part through issues and pull requests.
+Questions, ideas and offers to help go in
+[Discussions](https://github.com/harpchad/knobset/discussions) or to
+[hello@knobset.com](mailto:hello@knobset.com).
 
 ## Roles
 

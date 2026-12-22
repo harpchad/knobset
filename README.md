@@ -35,6 +35,19 @@ talkgroups are made up.
    Knobset takes a safety backup first, writes, waits for the pager to
    restart and checks every file byte for byte.
 
+## Get in touch
+
+- **Bugs and feature requests:**
+  [open an issue](https://github.com/harpchad/knobset/issues).
+- **Questions, pager test results and ideas:** start a thread in
+  [Discussions](https://github.com/harpchad/knobset/discussions).
+- **Want to help build Knobset?** Say hello in Discussions or write to
+  [hello@knobset.com](mailto:hello@knobset.com).
+  [CONTRIBUTING.md](CONTRIBUTING.md) covers how changes get in.
+- **Security problems:** report them privately, as
+  [SECURITY.md](SECURITY.md) describes, not in an issue.
+- **Anything else:** [hello@knobset.com](mailto:hello@knobset.com).
+
 ## How it talks to the pager
 
 The pager enumerates as a USB network adapter (CDC-ECM, so macOS and Linux
@@ -285,8 +298,8 @@ as described in [SECURITY.md](SECURITY.md). How decisions are made is in
 [GOVERNANCE.md](GOVERNANCE.md), plans for the year in
 [ROADMAP.md](ROADMAP.md), and the design in
 [ARCHITECTURE.md](ARCHITECTURE.md). Knobset collects no data; see
-[PRIVACY.md](PRIVACY.md). For anything else, write to
-[hello@knobset.com](mailto:hello@knobset.com).
+[PRIVACY.md](PRIVACY.md). To reach the maintainer, see
+[Get in touch](#get-in-touch).
 
 ## License
 
