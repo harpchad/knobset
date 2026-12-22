@@ -107,7 +107,7 @@ fn taken_instant(stamp: &str) -> Option<jiff::Timestamp> {
         None => (stamp, jiff::tz::TimeZone::system()),
     };
     let dt = jiff::civil::DateTime::strptime("%Y%m%d-%H%M%S", civil).ok()?;
-    Some(dt.to_zoned(tz).ok()?.timestamp())
+    Some(dt.to_zoned_datetime(tz).ok()?.timestamp())
 }
 
 fn sanitize(s: &str) -> String {

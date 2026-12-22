@@ -199,7 +199,7 @@ pub fn clone_set(source: &Path, target: &Path, templates: &Path) -> Result<(Writ
     let (radio, identity_tables, on_target, experimental) = r?;
 
     // With nothing to restore, the source's files go out verbatim.
-    let now = jiff::Zoned::now().strftime("%Y-%m-%d %H:%M:%S").to_string();
+    let now = jiff::ZonedDateTime::now().strftime("%Y-%m-%d %H:%M:%S").to_string();
     let (pc_db, pc_zip) = if identity_tables.is_empty() {
         (fs::read(source.join(PC_DB.trim_start_matches('/')))?, fs::read(source.join(BACKUP_PROFILE_ZIP))?)
     } else {

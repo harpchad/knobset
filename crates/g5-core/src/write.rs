@@ -394,7 +394,7 @@ pub fn edit_set(src: &Path, templates: &Path, edits: &Edits) -> Result<WriteSet>
     // Zones first, so knob edits can name a new or renamed zone. Then systems
     // (their talkgroup deletes cascade into knob lists), then knob
     // assignments, then deletes, so a knob can leave a system being deleted.
-    let now = jiff::Zoned::now().strftime("%Y-%m-%d %H:%M:%S").to_string();
+    let now = jiff::ZonedDateTime::now().strftime("%Y-%m-%d %H:%M:%S").to_string();
     let mut zones = Vec::new();
     for z in &edits.new_zones {
         zones.push(g5_codeplug::zone_edit::create_zone(&profile, z, &now)?);
@@ -668,7 +668,7 @@ fn table_diffs(ours: &Path, theirs: &Path) -> Result<Vec<g5_codeplug::compare::T
 
 /// PPS's time zone string: POSIX sign convention (UTC-5 is `GMT+05:00:00`).
 pub fn pps_zone_and_time() -> (String, String) {
-    let now = jiff::Zoned::now();
+    let now = jiff::ZonedDateTime::now();
     let secs = now.offset().seconds();
     let a = secs.unsigned_abs();
     let zone = format!("GMT{}{:02}:{:02}:{:02}", if secs < 0 { '+' } else { '-' }, a / 3600, a / 60 % 60, a % 60);
