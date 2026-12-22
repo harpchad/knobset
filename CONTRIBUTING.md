@@ -5,6 +5,9 @@ writes to real hardware, so a few rules here are stricter than usual.
 Everyone taking part follows the [Code of Conduct](CODE_OF_CONDUCT.md);
 [GOVERNANCE.md](GOVERNANCE.md) explains who decides what, and
 [ARCHITECTURE.md](ARCHITECTURE.md) is the map of the code.
+Questions, ideas and offers to help go in
+[Discussions](https://github.com/harpchad/knobset/discussions) or to
+[hello@knobset.com](mailto:hello@knobset.com).
 
 ## Reporting a problem
 
